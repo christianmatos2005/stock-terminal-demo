@@ -1,0 +1,13 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "demo": "node demo/start.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": { "dotenv": "^18.0.10", "express": "^5.3.0" }
+}

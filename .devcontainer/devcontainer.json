@@ -1,0 +1,15 @@
+{
+  "name": "Stock Terminal",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm ci && npm run build",
+  "postAttachCommand": "npm start",
+  "forwardPorts": [3001],
+  "portsAttributes": { "3001": { "label": "Stock Terminal", "onAutoForward": "openBrowser" } },
+  "secrets": {
+    "POLYGON_API_KEY": { "description": "Massive (Polygon) API key. Required." },
+    "FMP_API_KEY": { "description": "Financial Modeling Prep API key. Recommended." },
+    "ALPACA_KEY_ID": { "description": "Alpaca key ID, for live prices. Optional." },
+    "ALPACA_SECRET_KEY": { "description": "Alpaca secret key, for live prices. Optional." },
+    "SEC_CONTACT_EMAIL": { "description": "Contact email sent to the SEC with filing requests. Fills in P/E, P/B and research that FMP does not cover. Optional." }
+  }
+}

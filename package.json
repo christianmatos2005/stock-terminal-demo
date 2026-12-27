@@ -1,0 +1,20 @@
+{
+  "name": "stock-terminal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Terminal-style stock and ETF tracker (React, Vite, Express)",
+  "type": "module",
+  "workspaces": ["server", "client"],
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c yellow,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "demo": "concurrently -k -n server,client -c yellow,cyan \"npm run demo -w server\" \"npm run dev -w client\"",
+    "test": "npm test --workspaces",
+    "build": "npm run build -w client",
+    "app": "npm run build && npm start",
+    "build:pages": "npm run build:web-demo && node -e \"require('fs').copyFileSync('client/dist-web-demo/index.html','docs/index.html')\"",
+    "build:web-demo": "npm run build:web-demo -w client",
+    "start": "npm start -w server"
+  },
+  "devDependencies": { "concurrently": "^10.1.0" }
+}

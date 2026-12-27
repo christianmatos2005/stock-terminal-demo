@@ -1,0 +1,17 @@
+{
+  "name": "client",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build",
+    "build:web-demo": "vite build --mode web-demo && node scripts/inline.js web-demo",
+    "build:web-snapshot": "node scripts/snapshot.js && vite build --mode web-snapshot && node scripts/inline.js web-snapshot", "test": "node --test \"test/*.test.js\"" },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^6.0.0",
+    "@fontsource/ibm-plex-sans": "^6.0.0",
+    "lightweight-charts": "^5.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": { "@vitejs/plugin-react": "^6.4.0", "vite": "^8.4.6" }
+}
