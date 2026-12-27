@@ -1,6 +1,6 @@
 {
   "name": "Stock Terminal",
-  "short_name": "Terminal",
+  "short_name": "Stock Terminal",
   "description": "Stock and ETF tracker",
   "start_url": "/",
   "display": "standalone",

@@ -12,6 +12,6 @@ html = html
     script = read(path).replace(/<\/script/gi, '<\\/script');
     return '';
   })
-  .replace('</title>', '</title>\n    <meta name="description" content="A stock and ETF terminal. Type commands or tap to open charts, compare historical returns and edit a watchlist. Dark, dense layout like a trading terminal or market dashboard." />\n    <link rel="icon" href="icon.svg" />\n    <link rel="apple-touch-icon" href="icon-192.png" />\n    <meta name="mobile-web-app-capable" content="yes" />\n    <meta name="apple-mobile-web-app-capable" content="yes" />\n    <meta name="apple-mobile-web-app-title" content="Stock Terminal" />')
+  .replace('</title>', '</title>\n    <meta name="description" content="A stock and ETF terminal. Type commands or tap to open charts, compare historical returns and edit a watchlist. Dark, dense layout like a trading terminal or market dashboard." />\n    <link rel="icon" href="icon.svg" />\n    <link rel="apple-touch-icon" href="icon-192.png" />\n    <meta name="mobile-web-app-capable" content="yes" />\n    <meta name="apple-mobile-web-app-capable" content="yes" />')
   .replace('</body>', () => `<script type="module">${script}</script>\n  </body>`);
 writeFileSync(new URL('index.html', dir), html);
